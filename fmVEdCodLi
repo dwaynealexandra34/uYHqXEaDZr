@@ -1,0 +1,9 @@
+import random
+
+# Generating a random list of 10 numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sorting the list in descending order
+random_list.sort(reverse=True)
+
+print(random_list)
